@@ -17,7 +17,7 @@ A web application that generates personalized AI-powered stories and narrates th
 
 ## Demo Video
 
-🎥 [Watch the working demo here](#) *(replace `#` with your video link)*
+🎥 [Watch the working demo here]([https://drive.google.com/file/d/1i3eh-0ls27Jy0Lbof70W24QoWi8AIw_r/view?usp=drive_link]) *(replace `#` with your video link)*
 
 ---
 
